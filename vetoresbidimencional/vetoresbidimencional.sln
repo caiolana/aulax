@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "vetoresbidimencional", "vetoresbidimencional\vetoresbidimencional.csproj", "{8793C4B0-8186-4509-B21C-EA8756712BC0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8793C4B0-8186-4509-B21C-EA8756712BC0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8793C4B0-8186-4509-B21C-EA8756712BC0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8793C4B0-8186-4509-B21C-EA8756712BC0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8793C4B0-8186-4509-B21C-EA8756712BC0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {66AAC516-8B18-49C1-A449-16F32DE22C5B}
+	EndGlobalSection
+EndGlobal
